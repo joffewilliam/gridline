@@ -21,20 +21,20 @@ gridline lands in the middle. It ships a **complete, production-ready grid compo
 
 ## Features
 
-| | |
+| Feature | Description |
 |---|---|
-| ⚡ **Virtual scrolling** | Handles 100 000+ rows smoothly via `react-virtuoso` |
-| ↕️ **Multi-column sort** | Shift-click headers; smart comparators for numbers, dates, semver, alphanumeric codes |
-| 🔍 **Instant search** | Debounced full-text search across all visible columns |
-| 🎛️ **Constraint-aware filters** | Filter dropdowns that know about each other (cascading) |
-| 👁️ **Column visibility** | Toggle columns on/off, persisted to `localStorage` |
-| ✅ **Row selection** | Single or multi-select; Shift-click range select |
-| ✏️ **Inline editing** | Double-click any cell; bring your own editor component |
-| ↩️ **Undo / redo** | Full edit history with Ctrl+Z / Ctrl+Y |
-| 📤 **CSV export** | Exports visible columns; respects active filters and selection |
-| 💾 **Persistence** | Column prefs and sort state survive page reloads |
-| 🎨 **CSS custom properties** | Style via `--gl-*` tokens; no CSS-in-JS required |
-| 🧩 **Composable hooks** | Every feature is a standalone hook you can use in your own UI |
+| **Virtual scrolling** | Handles 100 000+ rows smoothly via `react-virtuoso` |
+| **Multi-column sort** | Shift-click headers; smart comparators for numbers, dates, semver, alphanumeric codes |
+| **Instant search** | Debounced full-text search across all visible columns |
+| **Constraint-aware filters** | Filter dropdowns that know about each other (cascading) |
+| **Column visibility** | Toggle columns on/off, persisted to `localStorage` |
+| **Row selection** | Single or multi-select; Shift-click range select |
+| **Inline editing** | Double-click any cell; bring your own editor component |
+| **Undo / redo** | Full edit history with Ctrl+Z / Ctrl+Y |
+| **CSV export** | Exports visible columns; respects active filters and selection |
+| **Persistence** | Column prefs and sort state survive page reloads |
+| **CSS custom properties** | Style via `--gl-*` tokens; no CSS-in-JS required |
+| **Composable hooks** | Every feature is a standalone hook you can use in your own UI |
 
 ---
 
