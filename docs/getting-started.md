@@ -3,7 +3,7 @@
 ## Installation
 
 ```bash
-npm install @joffewilliam/gridline
+npm install @wjoffe93/gridline
 ```
 
 gridline has three peer dependencies you need to install alongside it:
@@ -23,7 +23,7 @@ npm install react react-dom react-virtuoso
 Columns are plain objects. The minimum required fields are `key` and `header`:
 
 ```tsx
-import type { ColumnDef } from '@joffewilliam/gridline';
+import type { ColumnDef } from '@wjoffe93/gridline';
 
 interface Order {
   id: string;
@@ -44,7 +44,7 @@ const columns: ColumnDef<Order>[] = [
 ### 2. Render the grid
 
 ```tsx
-import { Grid } from '@joffewilliam/gridline';
+import { Grid } from '@wjoffe93/gridline';
 
 export function OrdersTable({ orders }: { orders: Order[] }) {
   return (

@@ -1,5 +1,5 @@
 {
-  "name": "@joffewilliam/gridline",
+  "name": "@wjoffe93/gridline",
   "version": "0.1.0",
   "description": "A fast, virtualized data grid for React — sorting, filtering, inline editing, undo/redo, and CSV export out of the box.",
   "keywords": [

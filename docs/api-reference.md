@@ -220,5 +220,5 @@ import type {
   FilterState, FilterCondition, FilterOperator,
   CellContext, EditorProps,
   GridSelection, EditEntry, GridState,
-} from '@joffewilliam/gridline';
+} from '@wjoffe93/gridline';
 ```
