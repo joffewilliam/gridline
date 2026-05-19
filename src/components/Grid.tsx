@@ -305,7 +305,7 @@ export function Grid<T extends Record<string, unknown>>(props: GridProps<T>) {
           <TableVirtuoso
             style={{ height: '100%', width: '100%' }}
             data={processedRows}
-            estimatedItemSize={estimatedRowHeight}
+            fixedItemHeight={rowHeight ?? estimatedRowHeight}
             fixedHeaderContent={() => (
               <tr>
                 {selectable && (
