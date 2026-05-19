@@ -16,7 +16,7 @@
   "homepage": "https://github.com/joffewilliam/gridline",
   "repository": {
     "type": "git",
-    "url": "https://github.com/joffewilliam/gridline.git"
+    "url": "git+https://github.com/joffewilliam/gridline.git"
   },
   "bugs": {
     "url": "https://github.com/joffewilliam/gridline/issues"
@@ -48,7 +48,8 @@
     "test:coverage": "vitest run --coverage",
     "lint": "eslint src --ext .ts,.tsx",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run build && npm run typecheck && npm test"
+    "prepublishOnly": "npm run build && npm run typecheck && npm test",
+    "pkg:fix": "npm pkg fix"
   },
   "peerDependencies": {
     "react": ">=17.0.0",
