@@ -41,7 +41,7 @@ gridline lands in the middle. It ships a **complete, production-ready grid compo
 ## Installation
 
 ```bash
-npm install gridline
+npm install @joffewilliam/gridline
 ```
 
 ### Peer dependencies
@@ -55,8 +55,8 @@ npm install react react-dom react-virtuoso
 ## Quick start
 
 ```tsx
-import { Grid } from 'gridline';
-import type { ColumnDef } from 'gridline';
+import { Grid } from '@joffewilliam/gridline';
+import type { ColumnDef } from '@joffewilliam/gridline';
 
 interface Employee {
   id: number;
@@ -210,7 +210,7 @@ const columns: ColumnDef<Order>[] = [
 ## Inline editing
 
 ```tsx
-import type { EditorProps, ColumnDef } from 'gridline';
+import type { EditorProps, ColumnDef } from '@joffewilliam/gridline';
 
 function SelectEditor<T>({ value, onCommit, onCancel }: EditorProps<T>) {
   return (
@@ -259,7 +259,7 @@ import {
   useSort, useFilter, useSearch,
   useColumnVisibility, useRowSelection,
   sortRows, filterRows, searchRows,
-} from 'gridline';
+} from '@joffewilliam/gridline';
 
 function MyCustomTable({ data, columns }) {
   const { sort, onHeaderClick, getSortDir } = useSort({ persistKey: 'my-table' });

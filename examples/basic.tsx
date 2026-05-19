@@ -3,8 +3,8 @@
  * Copy this into any React app that has gridline installed.
  */
 import React from 'react';
-import { Grid } from 'gridline';
-import type { ColumnDef } from 'gridline';
+import { Grid } from '@joffewilliam/gridline';
+import type { ColumnDef } from '@joffewilliam/gridline';
 
 interface Product {
   id: number;

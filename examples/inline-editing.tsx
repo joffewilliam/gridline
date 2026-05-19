@@ -3,8 +3,8 @@
  * column to edit. Ctrl+Z undoes commits. Edits are pushed to an imaginary API.
  */
 import React from 'react';
-import { Grid } from 'gridline';
-import type { ColumnDef, EditorProps } from 'gridline';
+import { Grid } from '@joffewilliam/gridline';
+import type { ColumnDef, EditorProps } from '@joffewilliam/gridline';
 
 interface Job {
   id: string;
