@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and
 
 ---
 
-## [0.1.0] — 2026-05-19
+## [1.0.0] — 2026-05-19
 
 Initial public release, extracted from [Stockpile](https://github.com/joffewilliam/stockpile) manufacturing inventory system.
 
@@ -31,5 +31,5 @@ Initial public release, extracted from [Stockpile](https://github.com/joffewilli
 - Full TypeScript definitions for all public APIs
 - Unit test suite for sort and filter utilities
 
-[Unreleased]: https://github.com/joffewilliam/gridline/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/joffewilliam/gridline/releases/tag/v0.1.0
+[Unreleased]: https://github.com/joffewilliam/gridline/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/joffewilliam/gridline/releases/tag/v1.0.0
